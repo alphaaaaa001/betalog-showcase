@@ -10,7 +10,13 @@ BetaLog 是一个面向多作者的长文写作与阅读平台。作者在这里
 
 ![首页](screenshots/home.png)
 
-![文章详情与评论区](screenshots/article.png)
+![AI 助手「稻草人」全页对话：工具调用可展开](screenshots/agent-space.png)
+
+![经典版文章页](screenshots/article-classic.png)
+
+![评论区与 AI 回复](screenshots/comments.png)
+
+![纸质版文章页](screenshots/article.png)
 
 ## 功能
 

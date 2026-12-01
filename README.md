@@ -12,6 +12,8 @@ BetaLog 是一个面向多作者的长文写作与阅读平台。作者在这里
 
 ![AI 助手「稻草人」全页对话：工具调用可展开](screenshots/agent-space.png)
 
+![编辑器与稻草人侧栏：检索文章、读草稿、直接改写](screenshots/editor-ai-sidebar.png)
+
 ![经典版文章页](screenshots/article-classic.png)
 
 ![评论区与 AI 回复](screenshots/comments.png)
